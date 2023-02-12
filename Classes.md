@@ -1,5 +1,4 @@
-# Classes
 ## abstract class Code
-## class account
-unique username
-contact information
+## class QR extends Code
+## class Barcode extends Code
+## class Account
