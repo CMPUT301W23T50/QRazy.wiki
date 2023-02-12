@@ -5,11 +5,11 @@ Welcome to the QRazy wiki!
 # Members
 | CCID              | Username   |
 | ------------------ | ------ |
-| spillai1   | cel017 |
-| rspurrel | ryanspurrell |
-| clee3      | hyun8648 |
-| sankur       | suryansh55 |
-| dingkun1          | Sodafishs |
+| spillai1   | [cel017](https://github.com/cel017) |
+| rspurrel | [ryanspurrell](https://github.com/rspurrel) |
+| clee3      | [hyun8648](https://github.com/hyun8648) |
+| sankur       | [suryansh55](https://github.com/suryansh55) |
+| dingkun1          | [Sodafishs](https://github.com/Sodafishs) |
 
 
 # Meetings
