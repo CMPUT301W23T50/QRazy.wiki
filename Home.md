@@ -1,4 +1,5 @@
 Welcome to the QRazy wiki!
+
 [Project Problem Description](https://eclass.srv.ualberta.ca/mod/page/view.php?id=6767418)
 
 # Members
@@ -16,5 +17,5 @@ Welcome to the QRazy wiki!
 
 # Project Milestones
  * Part 1
->  [Team](https://github.com/CMPUT301W23T50/QRazy/blob/main/doc/team.txt)
+    * [Team](https://github.com/CMPUT301W23T50/QRazy/blob/main/doc/team.txt)
  * Part 2
