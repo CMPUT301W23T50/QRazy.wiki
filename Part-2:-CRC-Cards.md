@@ -15,6 +15,7 @@ PlayerController
 | Gets list of scanned QR codes | DBConnector  |
 | Gets total scores of a player |  |
 | Gets the geolocation of a player as a Pair (longitude, latitude) |  |
+| Adds comments to QR codes |  |
 
 DBConnector
 | Responsibilities | Collaborators |
@@ -33,14 +34,16 @@ QRCode
 | Contains a visual representation | |
 | Contains a list of comments |  |
 
-QRController
-| Responsibilities | Collaborators |
-| - | - |
-| Players can comment on the QR | Player |
-|  | Comment |
-
 Comment
 | Responsibilities | Collaborators |
 | - | - |
-| Contains unique user ID of player |  |
+| Contains player obj | Player |
 | Contains a String comment |  |
+
+LeaderboardController
+| Responsibilities | Collaborators |
+| - | - |
+| Contains list of top ranking players | DBConnector |
+| Contains an estimate of the player's rank | Player |
+| Gets estimate of the player's rank | |
+| Gets list of top ranking players |  |
