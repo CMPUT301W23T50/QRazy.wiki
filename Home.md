@@ -17,9 +17,9 @@ Welcome to the QRazy wiki!
 * [Meeting 2](https://github.com/CMPUT301W23T50/QRazy/wiki/%23-Meeting-Minutes-2---February-12,-2023)
 
 # Project Milestones
- * Part 1
-    * [Team](https://github.com/CMPUT301W23T50/QRazy/blob/main/doc/team.txt)
- * Part 2
-    * [Product Backlog](https://github.com/CMPUT301W23T50/QRazy/wiki/Part-2:-Product-Backlog)
-    * [CRC Cards](https://github.com/CMPUT301W23T50/QRazy/wiki/Part-2:-CRC-Cards)
-    * [Story Board](https://github.com/CMPUT301W23T50/QRazy/wiki/Part-2:-Story-Board)
+### Part 1
+ * [Team](https://github.com/CMPUT301W23T50/QRazy/blob/main/doc/team.txt)
+### Part 2
+ * [Product Backlog](https://github.com/CMPUT301W23T50/QRazy/wiki/Part-2:-Product-Backlog)
+ * [CRC Cards](https://github.com/CMPUT301W23T50/QRazy/wiki/Part-2:-CRC-Cards)
+ * [Story Board](https://github.com/CMPUT301W23T50/QRazy/wiki/Part-2:-Story-Board)
