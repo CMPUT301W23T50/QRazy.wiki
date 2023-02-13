@@ -1,1 +1,1 @@
-# Part 2: Story Board
+![](# Part 2: Story Board  https://github.com/CMPUT301W23T50/QRazy/blob/main/doc/storyboard.png)
