@@ -1,4 +1,4 @@
-Player
+### Player
 | Responsibilities | Collaborators |
 | - | - |
 | Contains unique username | QRcode |
@@ -6,7 +6,7 @@ Player
 | Contains QR codes associated with account |  |
 | Contains user profile picture |  |
 
-PlayerController
+### PlayerController
 | Responsibilities | Collaborators |
 | - | - |
 | Adds/removes QR codes form player account | Player |
@@ -17,14 +17,14 @@ PlayerController
 | Gets the geolocation of a player as a Pair (longitude, latitude) |  |
 | Adds comments to QR codes |  |
 
-DBConnector
+### DBConnector
 | Responsibilities | Collaborators |
 | - | - |
 | Connects to remote database | Player |
 | Gets player, QR data from the remote database | QRCode |
 | Performs add/delete/update operations on the database |  |
 
-QRCode
+### QRCode
 | Responsibilities | Collaborators |
 | - | - |
 | Contains the QR code's hash | Player |
@@ -34,13 +34,13 @@ QRCode
 | Contains a visual representation | |
 | Contains a list of comments |  |
 
-Comment
+### Comment
 | Responsibilities | Collaborators |
 | - | - |
 | Contains player obj | Player |
 | Contains a String comment |  |
 
-LeaderboardController
+### LeaderboardController
 | Responsibilities | Collaborators |
 | - | - |
 | Contains list of top ranking players | DBConnector |
