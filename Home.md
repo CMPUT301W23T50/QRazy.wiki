@@ -14,6 +14,7 @@ Welcome to the QRazy wiki!
 
 # Meetings
 * [Meeting 1](https://github.com/CMPUT301W23T50/QRazy/wiki/Meeting-Minutes-1---February-7,-2023)
+* [Meeting 2](https://github.com/CMPUT301W23T50/QRazy/wiki/%23-Meeting-Minutes-2---February-12,-2023)
 
 # Project Milestones
  * Part 1
