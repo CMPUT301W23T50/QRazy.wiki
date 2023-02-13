@@ -38,6 +38,7 @@ QRController
 | - | - |
 | Players can comment on the QR | Player |
 |  | Comment |
+
 Comment
 | Responsibilities | Collaborators |
 | - | - |
