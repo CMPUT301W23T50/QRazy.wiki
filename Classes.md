@@ -1,4 +1,17 @@
-## abstract class Code
-## class QR extends Code
-## class Barcode extends Code
-## class Account
+```
+// code for the classes in java
+
+class Code
+    public 
+
+abstract class User
+
+class Player extends User
+
+class Owner extends User```
+
+
+
+
+
+
