@@ -8,4 +8,6 @@
 - [x] dingkun1
 
 ## Takeaways
-* We met the TA for the first time virtually and got the instruction of project part 2
+* First virtual meeting with the TA
+* Received more detail on project part 2, including project requirements and information on grading
+* Talked about team organization and shared contact info. Created and added group members + TA to a Discord server for easier communication
