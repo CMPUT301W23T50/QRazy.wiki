@@ -22,4 +22,4 @@ Welcome to the QRazy wiki!
 ### Part 2
  * [Product Backlog](https://github.com/CMPUT301W23T50/QRazy/wiki/Part-2:-Product-Backlog)
  * [CRC Cards](https://github.com/CMPUT301W23T50/QRazy/wiki/Part-2:-CRC-Cards)
- * [Story Board](https://github.com/CMPUT301W23T50/QRazy/wiki/Part-2:-Story-Board)
+ * [Mockup and Story Board](https://github.com/CMPUT301W23T50/QRazy/wiki/Part-2:-Story-Board)
