@@ -1,0 +1,1 @@
+* Assigned user stories to the members
