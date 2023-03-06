@@ -1,1 +1,1 @@
-* Discussed halfway point requirements with the TA
+* Discussed halfway point requirements and task distribution with the TA
