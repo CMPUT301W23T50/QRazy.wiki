@@ -1,0 +1,1 @@
+* Discussed halfway point requirements with the TA
